@@ -1,0 +1,38 @@
+---
+import BaseLayout from "~/layouts/BaseLayout.astro";
+
+// Placeholders below are replaced at scaffold time by `maison init <slug>`.
+const TENANT_NAME = "{{TENANT_NAME}}";
+const TENANT_TAGLINE = "{{TENANT_TAGLINE}}";
+---
+
+<BaseLayout>
+  <main class="flex-1 flex items-center justify-center px-6 py-24">
+    <section class="max-w-3xl text-center space-y-8">
+      <p class="uppercase tracking-[0.25em] text-sm text-brand-accent">
+        Bienvenue chez
+      </p>
+      <h1 class="font-heading text-6xl md:text-7xl text-brand-ink">
+        {TENANT_NAME}
+      </h1>
+      <p class="text-lg text-brand-ink/70 leading-relaxed">
+        {TENANT_TAGLINE}
+      </p>
+
+      <!--
+        ─────────────────────────────────────────────────────────
+        CLAUDE DESIGN INTEGRATION POINT
+        Replace this section with the components from your
+        Claude Design HTML. See DESIGN-INTEGRATION.md for the
+        recipe.
+        ─────────────────────────────────────────────────────────
+      -->
+
+      <div
+        class="inline-block border border-brand-accent/30 rounded-full px-6 py-3 text-sm text-brand-ink/60"
+      >
+        Concierge {TENANT_NAME} disponible en bas à droite ✦
+      </div>
+    </section>
+  </main>
+</BaseLayout>

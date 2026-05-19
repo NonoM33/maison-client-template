@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─────────────────────────────────────────────────────────────
+ * Brand tokens — override per-tenant.
+ * The CLI (`maison init`) substitutes the values below from the
+ * tenant config (theme.colors, theme.typography).
+ * ───────────────────────────────────────────────────────────── */
+:root {
+  --brand-primary: {{PRIMARY_COLOR}};
+  --brand-accent: {{ACCENT_COLOR}};
+  --brand-surface: {{SURFACE_COLOR}};
+  --brand-ink: {{INK_COLOR}};
+
+  --font-heading: {{HEADING_FONT}};
+  --font-body: {{BODY_FONT}};
+}
+
+html {
+  font-family: var(--font-body);
+  color: var(--brand-ink);
+  background: var(--brand-surface);
+}
